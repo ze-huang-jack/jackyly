@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jack's Site</title>
+    <meta name="description" content="Jack 的个人网站 | 第二个上线作品" />
+    
+    <!-- 超好看的现代配色 + 字体（Google Fonts + 系统字体栈） -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #fafafa;
+            --text: #1a1a1a;
+            --accent: #2563eb;     /* 亮蓝色 */
+            --gray: #64748b;
+            --card: #ffffff;
+            --shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0f172a;
+                --text: #e2e8f0;
+                --accent: #60a5fa;
+                --gray: #94a3b8;
+                --card: #1e293b;
+            }
+        }
+        
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem 1rem;
+            transition: all 0.3s;
+        }
+        
+        .container {
+            max-width: 720px;
+            width: 100%;
+            background: var(--card);
+            padding: 3rem 2.5rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--accent), #3b82f6);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+        
+        .subtitle {
+            font-size: 1.25rem;
+            color: var(--gray);
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+        
+        .content {
+            font-size: 1.1rem;
+            color: var(--text);
+            text-align: left;
+            background: rgba(0,0,0,0.02);
+            padding: 1.8rem;
+            border-radius: 14px;
+            margin: 2rem 0;
+            border-left: 4px solid var(--accent);
+        }
+        
+        .badge {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            margin-top: 1.5rem;
+            font-weight: 600;
+        }
+        
+        footer {
+            margin-top: 3rem;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hello, this is Jack's site!</h1>
+        <p class="subtitle">Welcome to my personal website</p>
+        
+        <div class="content">
+            <p>这里是我上线的<strong>第二个页面</strong>。</p>
+            <p>项目名叫 <strong>jackyly</strong>，部署在 Cloudflare Pages 上，全球 CDN 加速 + 免费 HTTPS。</p>
+            <p>目前还是很简洁，但我会慢慢把作品、博客、项目都放上来～</p>
+            <p>Feel free to explore here.</p>
+        </div>
+        
+        <div class="badge">第二个作品上线成功！</div>
+        
+        <footer>
+            © 2025 Jack · Deployed on <a href="https://pages.cloudflare.com" target="_blank">Cloudflare Pages</a>
+        </footer>
+    </div>
+</body>
+</html>
